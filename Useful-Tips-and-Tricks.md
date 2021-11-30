@@ -16,6 +16,10 @@ sudo apt-get -y install postgresql postgresql-contrib
 ```sh
 sudo passwd postgres
 ```
+### Start PostgreSQL Service:
+```sh
+sudo service postgresql start
+```
 ### Change PostgreSQL super user password:
 ```sh
 sudo -u postgres psql postgres
